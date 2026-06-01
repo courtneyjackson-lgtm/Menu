@@ -27,7 +27,7 @@ public class MenuOption extends Application {
 	@Override
 	public void start(Stage primaryStage) {
 		primaryStage.setTitle("Menu Guide");
-		try {
+		
 			MenuBar menuBar = new MenuBar();
 			Menu menu = new Menu("Menu");
 		
